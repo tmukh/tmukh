@@ -98,6 +98,23 @@ My portfolio: a 3D orrery of my projects, case studies, build logs and essays. N
 
 ### 🧰 What I work with
 
+**Security**
+
+![Microsoft 365 audit logs](https://img.shields.io/badge/Microsoft%20365%20audit%20logs-0078D4?style=for-the-badge)
+![Timeline Explorer](https://img.shields.io/badge/Timeline%20Explorer-4B5563?style=for-the-badge)
+
+**Setting up and learning**
+
+![SOF-ELK](https://img.shields.io/badge/SOF--ELK-1F6F54?style=for-the-badge)
+![DFIR-IRIS](https://img.shields.io/badge/DFIR--IRIS-5B4B9A?style=for-the-badge)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Kibana](https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white)
+![Hayabusa](https://img.shields.io/badge/Hayabusa-B4532A?style=for-the-badge)
+![Windows event logs](https://img.shields.io/badge/Windows%20event%20logs-0078D4?style=for-the-badge)
+![Active Directory](https://img.shields.io/badge/Active%20Directory-1F4E79?style=for-the-badge)
+
+**Engineering**
+
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
