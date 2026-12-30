@@ -17,22 +17,42 @@
   <img src="https://media.giphy.com/media/xTiIzJSKB4l7xTouE8/giphy.gif" width="100px"/>
 </h1>
 
-I'm Tarik, a platform engineer from Germany :de:!
+I'm Tarik, an incident responder from Germany :de:!
 
 ### About me
 
-- I build infrastructure and then run it in public <img src="https://media.giphy.com/media/tAjb5pyCEBhEb8jWxC/giphy.gif" width="30px">
-- I'm heading for **DevOps / SRE**
-- I still love the behind-the-scenes stuff, "behind the scenes" now means clusters, GitOps and the question of why the graph went flat at 3am
+- I work in **incident response and digital forensics**: finding out what an attacker did, from the traces they left behind <img src="https://media.giphy.com/media/tAjb5pyCEBhEb8jWxC/giphy.gif" width="30px">
+- I'm heading for **malware analysis and reverse engineering**, with a soft spot for threat hunting
+- I also build and run my own infrastructure, so I like to know how a system works before I ask how it was broken into
 - **M.Sc. Informatik at TU Berlin**. Before that, B.Sc. at RPTU Kaiserslautern
-- Everything I build ends up at **[takodana.dev](https://takodana.dev)** — projects, build logs and write-ups
+- My portfolio is **[takodana.dev](https://takodana.dev)**: projects, build logs and, from now on, security write-ups
 - I am a book worm 📚, you can see a list of my current and planned books here: <a href="https://www.goodreads.com/user/show/154602339-tarik"> <img src= "https://img.shields.io/badge/G-My%20goodreads-yellowgreen" width="80px" alt="Join me in reading!"> </a>
 - Fun fact: I can solve a Rubik's cube in 10.23 seconds
 - 📫 How you can reach me: [![Linkedin Badge](https://img.shields.io/badge/-Tarik-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/tarik-abu-mukh-753779231)
 
 ---
 
-### 🔭 What I'm building
+### 🛡️ Security
+
+**Practice case: business email compromise.** I worked through a Microsoft 365 account takeover from the raw audit logs: a fake app that users approved, inbox rules that hid the attacker's mail, and a new admin account. The data is a public set from [Invictus IR](https://github.com/invictus-ir/o365_dataset) (CC BY 4.0), so no real client is involved. The write-up will go on [takodana.dev](https://takodana.dev).
+
+**Detection lab.** A small Elastic and Kibana setup in Docker on my own PC, for searching the logs of practice cases like this one.
+
+### 🌱 What I'm learning
+
+| | |
+|---|---|
+| **Now** | Windows event logs, Active Directory and domain controllers |
+| **Next** | Ransomware investigations, and undoing obfuscated scripts |
+| **Later** | x86-64 assembly, reverse engineering and malware analysis |
+| **Curious about** | Exploits and penetration testing |
+
+### 🔭 What I've built
+
+The engineering side. The live demos run on my own cluster at home, so they may be asleep.
+
+<details>
+<summary>⚙️ glasswing, homelab-dev, night-sky-digest and takodana.dev</summary>
 
 #### [glasswing](https://github.com/tmukh/glasswing) · [try it in your browser →](https://takodana.dev/projects/glasswing/)
 A small language model you can watch think.
@@ -59,7 +79,9 @@ Retrieval over **51,282 astro-ph abstracts**, harvested from arXiv over OAI-PMH.
 Hybrid search — Postgres full-text and **pgvector** HNSW fused with reciprocal rank fusion, bge-m3 embeddings via Ollama on a local GPU. The part I'm proudest of is the evaluation: 80 queries (60 EN / 20 DE) graded by two LLM judges with a tie-break, then a 30-item human audit at **κ = 0.81**. Hybrid reaches **nDCG@10 0.72** against 0.69 semantic-only and 0.34 lexical-only, and a frozen snapshot guards it as a CI regression gate. Traced end-to-end with Langfuse. Personal project, one user.
 
 #### [takodana.dev](https://github.com/tmukh/takodana.dev) · [visit →](https://takodana.dev)
-My site: a 3D orrery of my projects, case studies, build logs and essays. Next.js static export with three.js, deployed to the cluster by Argo CD like everything else.
+My portfolio: a 3D orrery of my projects, case studies, build logs and essays. Next.js static export with three.js.
+
+</details>
 
 <details>
 <summary>🗄️ Older things, including my thesis</summary>
