@@ -79,7 +79,7 @@ Retrieval over **51,282 astro-ph abstracts**, harvested from arXiv over OAI-PMH.
 Hybrid search — Postgres full-text and **pgvector** HNSW fused with reciprocal rank fusion, bge-m3 embeddings via Ollama on a local GPU. The part I'm proudest of is the evaluation: 80 queries (60 EN / 20 DE) graded by two LLM judges with a tie-break, then a 30-item human audit at **κ = 0.81**. Hybrid reaches **nDCG@10 0.72** against 0.69 semantic-only and 0.34 lexical-only, and a frozen snapshot guards it as a CI regression gate. Traced end-to-end with Langfuse. Personal project, one user.
 
 #### [takodana.dev](https://github.com/tmukh/takodana.dev) · [visit →](https://takodana.dev)
-My portfolio: a 3D orrery of my projects, case studies, build logs and essays. Next.js static export with three.js.
+My portfolio and blog: security notes, projects and build logs. A plain static site built with Astro.
 
 </details>
 
